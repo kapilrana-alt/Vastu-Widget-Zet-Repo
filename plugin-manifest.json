@@ -1,0 +1,11 @@
+{
+  "service": "CREATOR",
+  "cspDomains": {
+    "connect-src": [
+      "https://www.zohoapis.in",
+      "https://*.zohoapis.in",
+      "https://corsproxy.io"
+    ]
+  },
+  "config": []
+}
